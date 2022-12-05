@@ -2,18 +2,18 @@ ServiCity is a web application to help users find a nearby automotive service th
 
 ## ServiCity members:
 
-Poll Chowdhury
-Jaideep Chunduri
-Andrea Cruc
-Remm Rizk
+* Poll Chowdhury
+* Jaideep Chunduri
+* Andrea Cruc
+* Remm Rizk
 
 
 Technology Stack used to develop the application:
 
-[Firebase](https://firebase.google.com/)
+* [Firebase](https://firebase.google.com/)
 
-[React](https://reactjs.org/)
+* [React](https://reactjs.org/)
 
-[Material UI](https://mui.com/material-ui/)
+* [Material UI](https://mui.com/material-ui/)
 
 Sprint Plans, Sprint Retrospectives, Backlogs, and Scrum Meeting Documentation will be found on this wiki!
