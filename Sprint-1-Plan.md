@@ -11,7 +11,7 @@ All members of SerViCity met on MS Teams on 9/27/2022 to talk about what needs t
 * The user can scroll through all the places. 
 3. "As a user, I should be able to see information about the service or the variations of products and why they may be of significance.
 * The insights section of the page will be a place where the user can seek further information on the service they are performing, whether it is types of oil and the brands associated with them for an oil change or types of tires (all-season or winter tires). 
-* This portion of the page would offer a pros and cons breakdown of the various options to make an educated decision on which is best suited to their needs.
+* This portion of the page would offer a pros and cons breakdown of the various options to decide which is best suited to their needs.
 
 ## Tasks
 ### Poll Chowdhury
