@@ -19,19 +19,3 @@ Technology Stack used to develop the application:
 * [Material UI](https://mui.com/material-ui/)
 
 Sprint Plans, Sprint Retrospectives, Backlogs, and Scrum Meeting Documentation will be found on this wiki!
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Welcome to the ServCity wiki!
