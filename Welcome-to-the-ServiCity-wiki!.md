@@ -1,3 +1,6 @@
+# Welcome to the ServiCity wiki!
+
+
 ServiCity is a web application to help users find a nearby automotive service that is the best-rated and closest to the user. It also provides the user an option to find parts for a service that they want to do At Home.
 
 ## ServiCity members:
