@@ -21,5 +21,5 @@ All members of SerViCity met on MS Teams on 9/27/2022 to talk about what needs t
 ### Jaideep Chunduri and Mahnoor
 * Front end includes - Home page and all of the pages for the specific service -> FR1: Displaying/Choosing a service icon
 
-### Andrea and Remm
+### Andrea and Reem
 * Insights feature-> FR9: Display insights sections
