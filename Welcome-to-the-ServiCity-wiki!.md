@@ -11,7 +11,9 @@ Remm Rizk
 Technology Stack used to develop the application:
 
 [Firebase](https://firebase.google.com/)
+
 [React](https://reactjs.org/)
+
 [Material UI](https://mui.com/material-ui/)
 
 Sprint Plans, Sprint Retrospectives, Backlogs, and Scrum Meeting Documentation will be found on this wiki!
