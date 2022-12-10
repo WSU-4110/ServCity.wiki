@@ -6,7 +6,7 @@ ServiCity is a web application to help users find a nearby automotive service th
 ## ServiCity members:
 * Poll Chowdhury
 * Jaideep Chunduri
-* Andrea Cruc
+* Andrea Cuc
 * Remm Rizk
 
 
