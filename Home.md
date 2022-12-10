@@ -7,7 +7,7 @@ ServiCity is a web application to help users find a nearby automotive service th
 * Poll Chowdhury
 * Jaideep Chunduri
 * Andrea Cuc
-* Remm Rizk
+* Reem Rizk
 
 
 Technology Stack used to develop the application:
