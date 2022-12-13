@@ -3,14 +3,14 @@
 Established goals of the app:
 - Provide easy access to car servicing locations
 - Display reliable information on a clean and concise platform
+- Established tech stack: React and Firebase
 
 
 
 ## What will we accomplish next week:
-- Create a structure for the beta app
-- Make a running basic UI 
-- Establish features
-
+- Display frontend (bare bones) UI using Figma
+- Research for database management system 
+- Focus on one maintenance and one car
 
 
 
