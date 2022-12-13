@@ -10,7 +10,7 @@ Established goals of the app:
 ## What will we accomplish next week:
 - Display frontend (bare bones) UI using Figma
 - Research for database management system 
-- Focus on one maintenance and one car
+- Brainstorm other features to include in the app
 
 
 
