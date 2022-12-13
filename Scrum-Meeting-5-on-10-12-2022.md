@@ -1,9 +1,12 @@
 # Meeting Details
 ## What we did in the previous week:
-
+- Sprint 1 presentation
+- Brainstorm further features to implement in app
 
 
 ## What will we accomplish next week:
+- Continue working on frontend structure
+- AtHome database research and implementation
 
 
 
