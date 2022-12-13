@@ -1,6 +1,6 @@
 # Meeting Details
 ## What we did in the previous week:
-
+- 
 
 
 ## What will we accomplish next week:
