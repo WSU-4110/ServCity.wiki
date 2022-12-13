@@ -6,7 +6,8 @@
 
 ## What will we accomplish next week:
 - Continue working on frontend structure
-- AtHome database research and implementation
+- AtHome firebase research and implementation
+- UML assignments
 
 
 
