@@ -5,8 +5,9 @@
 * [Sprint 2](https://github.com/WSU-4110/ServCity/wiki/Sprint-2-Plan)
 * [Sprint 3](https://github.com/WSU-4110/ServCity/wiki/Sprint-3-Plan)
 # Backlogs for Sprints
-* [Backlog for Sprint 1]()
-* [Backlog for Sprint 2]()
+* [Backlog for Sprint 1](https://github.com/WSU-4110/ServCity/wiki/Backlog-for-Sprint-1)
+* [Backlog for Sprint 2](https://github.com/WSU-4110/ServCity/wiki/Backlog-for-Sprint-2)
+* [Backlog for Sprint 3](https://github.com/WSU-4110/ServCity/wiki/Backlog-for-Sprint-3)
 # Scrum Meetings
 * [Scrum Meeting 1 on 9/30/2022](https://github.com/WSU-4110/ServCity/wiki/Scrum-Meeting-1-on-9-30-2022)
 * [Scrum Meeting 2 on 10/04/2022](https://github.com/WSU-4110/ServCity/wiki/Scrum-Meeting-2-on-10-4-2022)
